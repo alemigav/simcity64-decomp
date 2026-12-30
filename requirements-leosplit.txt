@@ -1,0 +1,5 @@
+# Pinned LeoSplit pre-release audited in analysis/leosplit_report.md.
+# PyPI lists it as an alpha pre-release; re-audit before changing the pin.
+# sdist leosplit-1.2.0a1.tar.gz SHA-256:
+#   29f94e5f6d4275734a8a0493969cfddf8f07230b7d1dce3b830856d6ed525cce
+leosplit==1.2.0a1

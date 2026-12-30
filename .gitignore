@@ -1,0 +1,30 @@
+# Copyrighted game images and derived game data must never be committed.
+*.ndd
+*.d64
+*.z64
+*.n64
+*.v64
+*.disk
+*.bin
+*.rom
+
+# Local-only evidence directories (see docs/evidence_ledger.md)
+/evidence/local/
+/local/
+/extracted/
+/split-*/
+/build/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# OS noise
+.DS_Store
+
+# Local tool state (not part of the project)
+.mimocode/

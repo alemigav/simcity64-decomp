@@ -1,0 +1,38 @@
+SimCity 64 RE foundation — tool and runtime versions recorded 2026-12-30 (UTC)
+================================================================================
+
+Host / runtime
+  Platform:            macOS 26.6 arm64 (Darwin, zsh)
+  git:                 2.49.0
+  GitHub CLI (gh):     2.86.0 (account alemigav)
+  curl:                system (macOS)
+  python3 (tests):     3.13.18  (/opt/homebrew/bin/python3)
+
+Fingerprint tooling (this repository)
+  scripts/inspect_disk.py        run with python3 3.13.18, stdlib only
+  tests/test_inspect_disk.py     21 tests, unittest discover: OK; pytest 9.2.0: 21 passed
+
+LeoSplit audit environment (throwaway venv under /tmp; not part of the repo)
+  python:              3.13.18 [Clang 21.0.0]
+  pip:                 26.2.2
+  pytest:              9.2.0
+  leosplit:            1.2.0a1  (PyPI, uploaded 2026-06-01T03:13:12Z)
+    sdist sha256:      29f94e5f6d4275734a8a0493969cfddf8f07230b7d1dce3b830856d6ed525cce
+    sdist size:        29469 bytes
+    wheel sha256:      1f51bf5445b7302b...(prefix only recorded; full digest available from PyPI JSON)
+    depends on:        nothing (requires-python >=3.9)
+    bundled tests:     23 passed in 0.06s
+
+Reference metadata captured
+  mamedev/mame hash/n64dd.xml
+    commit:            97f2dd1179d9  (committer date 2026-12-30T10:46:49Z)
+    file sha256:       0bbe1c9cff050d52e39358c2f162aaea8b85d20dbe16626795a260a378abadfb
+    software entry:    simcity (Sim City 64) serial NUD-DSCJ-JPN release 20000223
+    rom:               sim city 64 [nud-dscj-jpn].bin  size 70627520  crc 0b253f8f
+                       sha1 ebac4aaa4737f1fa58453fbb7bfb05b8012c5d3d
+
+  PyPI JSON for leosplit: https://pypi.org/pypi/leosplit/json (captured 2026-12-30)
+
+Not yet installed / not yet used (blocked on a verified disk image)
+  Ghidra, an N64DD-capable emulator (e.g. Mupen64Plus-Next / Parallel N64), N64Recomp,
+  leo64dd-python, 64DD MFS Manager: none installed or executed in this pass.
