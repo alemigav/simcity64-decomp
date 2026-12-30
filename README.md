@@ -24,8 +24,9 @@ repository is organised around.
 | LeoSplit manifest / extraction / rebuild | Blocked on a verified disk image | GitHub issues |
 | Disk-to-RDRAM map, Ghidra validation, emulator baseline | Blocked on a verified disk image and manifest | GitHub issues |
 
-Everything that can be established without the copyrighted disk image has been done; the
-remaining phases are tracked as issues on the repository's project board.
+Everything that can be established without the copyrighted disk image has been done.
+The remaining phases are tracked as GitHub issues grouped by phase milestones; start with
+the `input-needed` issue for a dump.
 
 ## No game data in this repository
 
